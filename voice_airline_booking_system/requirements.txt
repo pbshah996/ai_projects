@@ -1,0 +1,11 @@
+# Core (needed for the offline demo)
+pydantic>=2.0
+requests>=2.31          # only used by OpenAICompatibleClient
+
+# Real audio layer (optional — install when you're ready to go beyond the text demo)
+# faster-whisper>=1.0    # Whisper large-v3-turbo STT
+# kokoro-onnx>=0.4       # Kokoro TTS
+# soundfile>=0.12        # audio I/O for Kokoro output
+
+# Testing
+pytest>=8.0
